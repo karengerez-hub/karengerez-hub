@@ -1,6 +1,8 @@
-<h1 align="center">Hi, I'm Karen Gerez <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<!-- BANNER -->
 <p align="center">
- 
+  <img src="./assets/banner.png" width="100%" alt="Karen Gerez - Full Stack Web Developer">
+</p>
+
 ## About Me
 
 I'm a Computer Science Engineering student and Full Stack Developer from Buenos Aires. I enjoy taking an idea from the database design all the way to a functional web interface.
