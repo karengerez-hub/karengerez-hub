@@ -8,10 +8,9 @@
 I'm a Computer Science Engineering student and Full Stack Developer from Buenos Aires. I enjoy taking an idea from the database design all the way to a functional web interface.
 
 My focus is on understanding how systems work under the hood—whether that means structuring an API, optimizing queries, or debugging frontend behavior. Alongside my university coursework, I spend my time building web projects to put theory into practice and improve my workflow.
-
 <br>
 
-<h1 align=center>Tech Stack👩🏻‍💻</h1>
+## Tech Stack👩🏻‍💻
 <!--tech stack icons-->
 <div align=center>
    <h3>Frontend</h3>
