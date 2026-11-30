@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Karen Gerez - Full Stack Web Developer">
+  <img src="./assets/image_14274c67.jpg" width="100%" alt="Karen Gerez - Full Stack Web Developer">
 </p>
 
 ## About Me
