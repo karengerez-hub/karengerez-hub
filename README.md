@@ -1,33 +1,10 @@
-<!-- BANNER -->
-<p align="center">
-  <img src="./assets/image_14274c67.jpg" width="100%" alt="Karen Gerez - Full Stack Web Developer">
-</p>
+<h1 align="center">Hi! I'm Karen Gerez 👋</h1>
+<h3 align="center">Full Stack Developer · Computer Science Engineering Student</h3>
 
 ## About Me
 
-I'm a Computer Science Engineering student and Full Stack Developer from Buenos Aires. I enjoy taking an idea from the database design all the way to a functional web interface.
+I'm a Full Stack Developer and Computer Science Engineering student based in Buenos Aires, Argentina.
 
-My focus is on understanding how systems work under the hood—whether that means structuring an API, optimizing queries, or debugging frontend behavior. Alongside my university coursework, I spend my time building web projects to put theory into practice and improve my workflow.
+My work focuses on developing web applications, from backend architecture and database design to frontend implementation. I've built projects involving management systems and e-commerce platforms, working with application logic, data handling, and API integration.
 <br>
 
-## Tech Stack👩🏻‍💻
-<!--tech stack icons-->
-<div align=center>
-   <h3>Frontend</h3>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,ts,react,angular,tailwind,bootstrap,nextjs,vite,vitest,figma&theme=light" />
-  </a>
-  <h3>Backend</h3>
-   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,php,laravel,cs&theme=light" />
-  </a>
-   <h3>Databases</h3>
-    <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,sqlite&theme=light" />
-  </a>
-    <h3>Tools & DevOps</h3>
-     <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&theme=light" />
-  </a>
-  </div>
-<br>
